@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+header {
+    background-image: url(https://european-union.europa.eu/sites/default/files/styles/embed_large/public/2024-05/european-map_en.jpg?itok=guLiLTAV);
+
+    .siteTitle {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .card-img-top {
+        object-fit: cover;
+        height: 300px;
+    }
+
+    .card {
+        border: none;
+
+    }
+
+    .btn {
+        background-color: rgb(49, 46, 46);
+        border: none;
+
+    }
+}
